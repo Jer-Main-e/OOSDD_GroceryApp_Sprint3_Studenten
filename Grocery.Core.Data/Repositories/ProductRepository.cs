@@ -41,5 +41,13 @@ namespace Grocery.Core.Data.Repositories
             product.Id = item.Id;
             return product;
         }
+
+        public List<string> SearchNames(string searchTerm)
+        {
+            return GetAll()
+                .Where(p => p.Name.Contains(searchTerm, StringComparison.OrdinalIgnoreCase))
+                .Select(p => p.Name)  // Extract only the names
+                .ToList();
+        }
     }
 }

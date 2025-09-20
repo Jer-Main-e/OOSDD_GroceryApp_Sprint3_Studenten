@@ -52,6 +52,11 @@ namespace Grocery.App.ViewModels
             Load(value.Id);
         }
 
+        public List<string> SearchNames(string searchTerm)
+        {
+            return SearchNames(searchTerm);
+        }
+
         [RelayCommand]
         public async Task ChangeColor()
         {
