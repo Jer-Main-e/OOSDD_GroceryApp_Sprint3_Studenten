@@ -42,11 +42,10 @@ namespace Grocery.Core.Data.Repositories
             return product;
         }
 
-        public List<string> SearchNames(string searchTerm)
+        public List<Product> SearchNames(string searchTerm)
         {
             return GetAll()
-                .Where(p => p.Name.Contains(searchTerm, StringComparison.OrdinalIgnoreCase))
-                .Select(p => p.Name)  // Extract only the names
+                .Where(p => p.Name.Contains(searchTerm, StringComparison.OrdinalIgnoreCase) && p.Stock > 0)
                 .ToList();
         }
     }

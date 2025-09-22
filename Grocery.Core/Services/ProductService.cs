@@ -38,7 +38,7 @@ namespace Grocery.Core.Services
             return _productRepository.Update(item);
         }
 
-        public List<string> SearchNames(string searchTerm)
+        public List<Product> SearchNames(string searchTerm)
         {
             return _productRepository.SearchNames(searchTerm);
         }

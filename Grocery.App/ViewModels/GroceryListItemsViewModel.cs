@@ -52,7 +52,7 @@ namespace Grocery.App.ViewModels
             Load(value.Id);
         }
 
-        public List<string> SearchNames(string searchTerm)
+        public List<Product> SearchNames(string searchTerm)
         {
             return SearchNames(searchTerm);
         }

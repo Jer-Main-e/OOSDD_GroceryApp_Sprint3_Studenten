@@ -14,6 +14,6 @@ namespace Grocery.Core.Interfaces.Repositories
 
         public Product? Update(Product item);
 
-        public List<string> SearchNames(string searchTerm);
+        public List<Product> SearchNames(string searchTerm);
     }
 }
